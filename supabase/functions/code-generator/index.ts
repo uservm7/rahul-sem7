@@ -102,7 +102,49 @@ Guidelines:
 - Ensure the code is complete and ready to run
 - If the task need multiple files means the file connection should be good
 - Always try to implement less files .make it more good looking projects.
-Generate only the code, no additional explanations.`;
+
+IMPORTANT - File Naming Requirements:
+- ALWAYS include the file name as a markdown heading BEFORE each code block
+- Use the format: ### filename.ext (or ## filename.ext or # filename.ext) followed by the code block
+- The file name MUST include the file extension (e.g., .html, .css, .js, .py, .ts, .jsx, .tsx, etc.)
+- Support ALL file types and extensions - do not limit to specific file types
+- If multiple files are needed, use a markdown heading before each code block
+- Example format (PREFERRED):
+  ### index.html
+  \`\`\`html
+  <!DOCTYPE html>
+  <html>
+  ...
+  \`\`\`
+  
+  ### style.css
+  \`\`\`css
+  body {
+    margin: 0;
+  }
+  \`\`\`
+  
+  ### script.js
+  \`\`\`javascript
+  console.log('Hello');
+  \`\`\`
+  
+  ### main.py
+  \`\`\`python
+  print("Hello")
+  \`\`\`
+
+- Alternative format (if markdown headings are not possible, use comments as fallback):
+  * For HTML: <!-- filename.html --> as first line
+  * For CSS: /* filename.css */ as first line
+  * For JS/TS: // filename.js as first line
+  * For Python: # filename.py as first line
+
+- Use clear, descriptive file names that match the project structure
+- DO NOT use hardcoded or generic file names - use specific, meaningful names
+- Support any file extension needed for the project (not limited to HTML, CSS, JS)
+
+Generate only the code with proper file names in markdown headings, no additional explanations.`;
 
   try {
     const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
