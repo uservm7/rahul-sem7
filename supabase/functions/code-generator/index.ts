@@ -96,11 +96,12 @@ Guidelines:
 - Write clean, well-documented code
 - Follow best practices and design patterns
 - Include error handling and edge cases
-- Add helpful comments explaining complex logic
 - Make the code modular and maintainable
 - Include any necessary imports or dependencies
+- The complete code should be working on production 
 - Ensure the code is complete and ready to run
-
+- If the task need multiple files means the file connection should be good
+- Always try to implement less files .make it more good looking projects.
 Generate only the code, no additional explanations.`;
 
   try {
@@ -111,7 +112,7 @@ Generate only the code, no additional explanations.`;
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({
-        model: 'llama-3.3-70b-versatile',
+        model: 'openai/gpt-oss-20b',
         messages: [
           { role: 'system', content: systemPrompt },
           { role: 'user', content: state.refinedPrompt }
